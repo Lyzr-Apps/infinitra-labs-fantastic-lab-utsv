@@ -1,0 +1,12 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "69a1c0f8fd4a0d8eaf319012",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_voice": false,
+  "schema": {
+    "response": "string - The AI response message",
+    "mode": "string - The current AI mode used"
+  }
+}

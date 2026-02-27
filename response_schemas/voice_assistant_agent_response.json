@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Assistant Agent",
+  "agent_id": "69a1c0f81ceead1a00d44c25",
+  "description": "Provides voice-based conversational interaction \u2014 accepts speech input and delivers spoken responses for hands-free use.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

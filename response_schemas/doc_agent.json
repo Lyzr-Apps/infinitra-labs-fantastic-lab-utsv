@@ -1,0 +1,13 @@
+{
+  "agent_name": "Document Analyst Agent",
+  "agent_id": "69a1c0f84e3230e93c822ee7",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_voice": false,
+  "schema": {
+    "summary": "string - Document summary or analysis response",
+    "key_points": "string - Key points extracted from document as comma separated values",
+    "response": "string - Direct answer to user question about the document"
+  }
+}

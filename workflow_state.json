@@ -1,0 +1,17 @@
+{
+  "agents": {
+    "chat_agent": {
+      "id": "69a1c0f8fd4a0d8eaf319012",
+      "name": "Chat Agent"
+    },
+    "doc_agent": {
+      "id": "69a1c0f84e3230e93c822ee7",
+      "name": "Document Analyst Agent"
+    },
+    "voice_agent": {
+      "id": "69a1c0f81ceead1a00d44c25",
+      "name": "Voice Assistant Agent",
+      "is_voice": true
+    }
+  }
+}

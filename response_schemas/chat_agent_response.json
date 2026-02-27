@@ -1,0 +1,16 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "69a1c0f8fd4a0d8eaf319012",
+  "description": "Handles multi-turn text conversations, answers questions, assists with writing, coding, research, and analysis. Adapts behavior based on selected AI mode (Creative, Technical, Business, Research).",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "mode": "string"
+  },
+  "example_response": {
+    "response": "The AI response message",
+    "mode": "The current AI mode used"
+  }
+}

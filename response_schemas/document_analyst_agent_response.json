@@ -1,0 +1,26 @@
+{
+  "agent_name": "Document Analyst Agent",
+  "agent_id": "69a1c0f84e3230e93c822ee7",
+  "description": "Processes uploaded files (PDF, DOCX, images, spreadsheets), extracts content, summarizes, and answers questions about the document.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "key_points": "string",
+    "response": "string"
+  },
+  "example_response": {
+    "summary": "Document summary or analysis response",
+    "key_points": "Key points extracted from document as comma separated values",
+    "response": "Direct answer to user question about the document"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

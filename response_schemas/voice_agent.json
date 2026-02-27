@@ -1,0 +1,11 @@
+{
+  "agent_name": "Voice Assistant Agent",
+  "agent_id": "69a1c0f81ceead1a00d44c25",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "is_voice": true,
+  "schema": {
+    "response": "string - The spoken response text"
+  }
+}
